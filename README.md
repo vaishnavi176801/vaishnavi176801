@@ -1,33 +1,18 @@
-<div align="center">
+ <div align="center">
 
-<img src="./assests/sky.svg" width="100%" height="250px"/>
+<img src="./assests/sky.svg" width="100%" height="200px"/>
 
-<br>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=700&size=45&duration=2500&pause=1000&color=FFFFFF&background=FFFFFFF&center=true&vCenter=true&width=800&lines=Vaishnavi+Bharti;Software+Developer;AI+%26+UX+Explorer;Building+Future+Technology"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=700&size=40&duration=2500&pause=1000&color=FFFFFF&center=true&vCenter=true&width=750&lines=Vaishnavi+Bharti;Computer+Science+Student;Software+Developer"/>
 
 </div>
 
-<h1>
-<img src="./assests/cat.svg" width="50px"/>
- About Me
-</h1>
+## <img src="./assests/cat.svg" width="35px"/> About Me
 
-Hi! I'm **Vaishnavi Bharti**, a third-year Computer Science student passionate about creating meaningful technology through software development, artificial intelligence, and user-centered design.
+Hi! I'm **Vaishnavi Bharti**, a third-year Computer Science student with experience developing software applications, working with databases, and building web and mobile solutions.
 
-I enjoy building applications that combine strong engineering with intuitive experiences. My interests sit at the intersection of **software development, AI, and UX design**, where technology meets creativity.
+I enjoy solving problems, learning new technologies, and turning ideas into functional applications. I'm always looking for opportunities to grow my technical skills and contribute to meaningful projects.
 
-Currently exploring:
-
-✨ Machine Learning  
-☁️ Cloud Technologies & AWS  
-🤖 Artificial Intelligence  
-🎨 Human-Centered Design  
-
-
----
-
-# 🚀 What I Build
+## 💻 Technical Skills
 
 <div align="center">
 
@@ -35,105 +20,37 @@ Currently exploring:
 
 </div>
 
+## 🚀 Featured Projects
 
----
+**💸 QuickCash**  
+An Android application connecting people with micro-job opportunities, featuring authentication, real-time database functionality, and payment integration.
 
-# 🌌 Featured Projects
+`Java` `Android Studio` `Firebase` `PayPal API`
 
+**📚 Lumora**  
+A full-stack educational platform developed for a client, with responsive interfaces and database-driven functionality.
 
-## 💸 QuickCash
+`React` `Next.js` `MySQL` `REST APIs` `Figma`
 
-**A mobile platform connecting people with micro-job opportunities.**
+**☕ BrewBuzz**  
+A cafe discovery application featuring location-based exploration and API integrations.
 
-Built an Android application with:
+`React` `Firebase` `OpenStreetMap API` `Unsplash API`
 
-- User authentication
-- Role-based experiences
-- Real-time database management
-- Payment integration
+## 🌐 Community Involvement
 
-**Tech:** Java · Android Studio · Firebase · PayPal API
+- **Tech Talk Atlantic** — Participating in technology-focused community initiatives.
+- **Watt Wire** — Exploring collaboration and technology-driven projects.
 
-
----
-
-## 📚 Lumora
-
-**A full-stack educational platform designed for a client.**
-
-Focused on:
-
-- Responsive user experiences
-- Front-end development
-- Database-driven functionality
-- Client collaboration
-
-**Tech:** React · Next.js · MySQL · REST APIs · Figma
-
-
----
-
-## ☕ BrewBuzz
-
-**A cafe discovery application built for exploring local experiences.**
-
-Features:
-
-- Location-based discovery
-- API integration
-- Interactive user experience
-
-**Tech:** React · Firebase · OpenStreetMap API · Unsplash API
-
-
----
-
-# 🛰️ Beyond Coding
-
-Technology is not only about writing code — it is about creating experiences that help people.
-
-I have been involved with communities like:
-
-🌐 **Tech Talk Atlantic**  
-Supporting technology-focused community initiatives and conversations.
-
-⚡ **Watt Wire**  
-Exploring innovation, collaboration, and technology-driven projects.
-
-
----
-
-# 🌠 My Interests
-
-🪐 Exploring the future of AI  
-🌊 Interested in marine technology and environmental applications  
-🎨 Designing beautiful digital experiences  
-🚀 Building software that creates impact
-
-
----
-
-# 📡 Let's Connect
+## 📫 Connect With Me
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/vaishnavi-bharti/">
+<a href="https://www.linkedin.com/in/vaishnavi-bharti/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:vaish.navi12376@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
-<img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<br><br>
 
-</a>
-
-<a href="mailto:vaish.navi12376@gmail.com">
-
-<img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white"/>
-
-</a>
-
-</div>
-
-
-<div align="center">
-
-<img src="./assests/cat.svg" width="100%" height="250px"/>
+<img src="./assests/cat.svg" width="100%" height="180px"/>
 
 </div>
