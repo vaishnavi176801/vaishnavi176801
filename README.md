@@ -1,10 +1,4 @@
- <div align="center">
 
-<img src="./assests/sky.svg" width="100%" height="220px"/>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=700&size=40&duration=2500&pause=1000&color=FFFFFF&center=true&vCenter=true&width=800&lines=Vaishnavi+Bharti;Computer+Science+Student;Software+Developer"/>
-
-</div>
 
 ## <img src="./assests/cat.svg" width="35px"/> About Me
 
